@@ -1,0 +1,213 @@
+Q1. Write a program to calculate the electricity bill 
+using only if statement? (accept number of unit from user) 
+according to the following criteria:
+
+#solution 1
+
+reading= input("Please give the elecricity rading in Units :")
+
+reading1 = int(reading)
+
+if reading1 <100:
+    bill - 0
+
+if reading1 > 100:
+    bill = (reading1 -100)*5
+
+if reading1 > 200:
+    bill = (100*5)+(reading1-200)*10
+    
+print(f"You have spend {reading1} units your final bill is {bill} ") 
+
+
+Q2. Write a program to accept percentage from the user and display the grade according to the following criteria:
+
+
+#Solution 2
+
+marks= input(f"Please enter your percentage out of 100 :=")
+
+marks=int(marks)
+if marks > 90 :
+    print("Your grade is A")
+elif marks > 80 and marks <= 90 :
+    print("Your grade is B")
+elif marks > 60 and marks <= 80 :
+    print("Your grade is C")
+else :
+    print("Your grade is D") 
+
+
+
+Q3. Accept the age of 4 people and display the youngest one?
+
+
+#solution3
+
+age1 = int(input("please provide age of 1st person"))
+age2 = int(input("please provide age of 2nd person"))
+age3 = int(input("please provide age of 3rd person"))
+age4 = int(input("please provide age of 4th person"))
+
+youngest= age1
+
+if age2<youngest:
+    youngest=age2
+
+if age3<youngest:
+    youngest=age3
+
+if age4<youngest:
+    youngest=age4
+
+print(f"{youngest} is the youngest age")
+
+
+
+
+Q4. A company decided to give bonus to employee 
+according to following criteria:
+
+Time period of Service Bonus
+ More than 10 years 10%
+ >=6 and <=10 8%
+ Less than 6 years 5%
+
+#solution4
+
+
+yr=float(input("please provide you year of service for bonus"))
+
+if yr > 6:
+    bonus = 5
+if yr >=6 and yr <=10:
+    bonus = 8
+if yr>10 :
+    bonus = 10
+
+print(f"Your bonus as per your {yr} year of service is {bonus}")    
+
+
+
+Q5. Accept three numbers from the user and 
+display the second largest number?
+
+
+#solution5
+
+f1=int(input("Please enter the first number"))
+f2=int(input("Please enter the second number"))
+f3=int(input("Please enter the third number"))
+
+if (f1>f2 and f2>f3) or (f3<f2 and f2<f1)   :
+    print(f"{f2} is the second greatest number")
+elif (f1>f3 and f3>f2) or (f1<f3 and f3 < f2) :
+    print(f"{f3} is the second greatest number")   
+else:
+    print(f"{f1} is the second greatest number")
+
+
+
+Q6. Accept the marked price from the user and calculate
+the Net amount as (Marked Price – Discount) to pay 
+according to following criteria:
+Marked Price Discount
+ >10000 20%
+ >7000 and <=10000 15%
+ <=7000 10%
+
+
+#solution6
+
+mp = int(input(f"Please enter your marked price of the comodity"))
+
+if mp <=7000:
+    discount=10
+    new_price =mp-(mp*10/100)
+if mp >7000 and mp <=10000:
+    dicount= 15
+    new_price = mp-(mp*15/100)
+if mp >10000:
+    discount = 20
+    new_price = mp-(mp*20/100)
+
+print(f"The total discount on the comodity is {discount}% and final price is {new_price}")
+
+
+
+
+
+Q7. Accept the marks of English, Math and Science, 
+Social Studies Subject and display the stream allotted 
+according to following:
+All Subjects more than 80 marks — Science Stream
+English >80 and Math, Science above 50 — Commerce Stream
+English > 80 and social studies > 80 — Humanities
+
+#solution7
+
+eng = int(input(f"Please enter your English marks"))
+math = int(input(f"Please enter your Maths marks"))
+sci = int(input(f"Please enter your Science marks"))
+ss = int(input(f"Please enter your Social Science marks"))
+
+
+if eng>=80 and math>=80 and sci>=80 and ss>=80:
+    print(f"You are Eligible for science stream")
+if eng>80 and  (80>math>50 and 80>sci>50):
+    print(f"You are Eligible for Commerce Stream")
+if eng>80 and ss> 80 :
+    print(f"You are eligible for humanities")
+else :
+    print(f"Choice is yours")
+
+
+
+Q8. Write a program to display "Hello" if a number entered 
+by user is a multiple of five, otherwise print "Bye"?
+
+
+#solution8
+
+num= int(input(f"Please enter the number"))
+
+if num%5 == 0:
+ print("Hello")
+
+else:
+ print("bye")
+
+
+
+Q9. Write a program to check whether the last digit of a number
+(entered by user) is divisible by 3 or not?
+
+
+
+#solution9
+
+number1= input(f"Please enter your number")
+
+num2= number1[-1]
+
+last_num = int(num2)
+
+if last_num%3==0:
+    print(f"last digit is divisible by 3")
+else:
+    print (f"last digit is not divisible by 3")
+
+
+
+Q10. Write a program to check whether a number entered 
+is three-digit number or not?
+
+
+#solution10
+
+number1 = input(f"Please enter your number")
+
+if len(number1)==3:
+    print (f"Your number has three digits")
+else :
+    print (f"Your number does not have three digits")
